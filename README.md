@@ -76,6 +76,19 @@ Monitors backend health, active network sniffing adapters, NVIDIA CUDA / Tensor 
 
 ---
 
+### 7. 📊 Dataset & Flow-Based Training Intelligence
+Provides a comprehensive visual breakdown of the **CIC-IDS2017** benchmark dataset:
+- **Packet vs. Flow Comparison:** Explains why bidirectional flow analysis succeeds on encrypted HTTPS traffic without invading user privacy.
+- **5-Day Attack Timeline:** Visualizes Monday-to-Friday cyber warfare captures (Benign, Brute Force, DoS/Heartbleed, Web Attacks, and Volumetric DDoS).
+- **41 Behavioral Features:** Categorized into packet size dynamics, TCP flag signatures, inter-arrival time (IAT), and throughput rates.
+- **Presenter Viva Cheat Sheet:** In-app quick-reference cards designed for college presentations and technical viva examinations.
+
+<p align="center">
+  <img src="assets/screenshots/07_dataset_training_intelligence.png" alt="CIC-IDS2017 Dataset and Training View" width="95%" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
+</p>
+
+---
+
 ## 🔬 Core Research Benchmark (Spec §41)
 
 All 6 models evaluated on identical test flow traffic with zero data leakage:

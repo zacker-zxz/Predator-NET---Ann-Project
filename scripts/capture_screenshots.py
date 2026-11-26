@@ -119,6 +119,12 @@ def main():
             time.sleep(2.0)
             page.screenshot(path=str(SCREENSHOTS_DIR / "06_system_operations.png"), full_page=False)
 
+            # 7. Dataset & Training View
+            print("[*] Capturing 07: Dataset & Training View...")
+            page.locator("button:has-text('Dataset & Training')").click()
+            time.sleep(2.0)
+            page.screenshot(path=str(SCREENSHOTS_DIR / "07_dataset_training_intelligence.png"), full_page=False)
+
             browser.close()
             print("[+] All screenshots successfully captured in assets/screenshots/")
 

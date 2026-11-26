@@ -6,6 +6,7 @@ import { LiveFirewallView } from './views/LiveFirewallView';
 import { AttackSimulatorView } from './views/AttackSimulatorView';
 import { ModelStudioView } from './views/ModelStudioView';
 import { AlgorithmView } from './views/AlgorithmView';
+import { DatasetView } from './views/DatasetView';
 import { SettingsView } from './views/SettingsView';
 import { OperationsView } from './views/OperationsView';
 
@@ -291,6 +292,8 @@ export const App: React.FC = () => {
             onAttackTriggered={() => {}}
           />
         )}
+
+        {activeTab === 'dataset' && <DatasetView />}
 
         {activeTab === 'algorithm' && <AlgorithmView />}
 

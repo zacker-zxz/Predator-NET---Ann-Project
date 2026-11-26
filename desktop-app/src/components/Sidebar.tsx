@@ -10,6 +10,7 @@ import {
   Wifi,
   Layers,
   Binary,
+  Database,
 } from 'lucide-react';
 import { ActiveTab, Telemetry } from '../types';
 
@@ -47,6 +48,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
       label: 'Attack Hub (k6)',
       icon: <Flame className="w-4 h-4 text-amber-400" />,
       badge: 'DEMO',
+    },
+    {
+      id: 'dataset',
+      label: 'Dataset & Training',
+      icon: <Database className="w-4 h-4 text-cyan-400" />,
+      badge: 'CIC-IDS',
     },
     {
       id: 'algorithm',
